@@ -455,7 +455,7 @@ section{padding:var(--section-pad) 0;position:relative}
 .mm-arc-links a:hover{color:#e6cf9c;border-bottom-color:#c7a972}
 .mm-arc-links .on{color:#e6cf9c;font-weight:600;padding:2px 0}
 .mm-arc-ver{font-size:.74rem;letter-spacing:.08em;color:#8f8877}
-@media print{.mm-arc,.gallery-more{display:none!important}}
+@media print{.mm-arc,.gallery-more{display:none!important}.reveal{opacity:1!important;transform:none!important;transition:none!important}.nav{position:absolute!important}}
 /* v1.1.2 휴대폰 보정 (2026-11-02) — 자격 목록 글자 세로 쪼개짐: 숨은 「자격증 보기」 문구가 자리를 차지하던 것 제거 */
 @media(max-width:640px){
   .cert-item{grid-template-columns:62px 1fr auto;gap:12px}
@@ -532,13 +532,13 @@ section{padding:var(--section-pad) 0;position:relative}
           Since<strong>1993</strong>ARCHITECT
         </div>
         <div class="hero-img hero-img-1">
-          <img src="images/익산_글로벌교류센터.jpg" alt="익산 글로벌 교류센터">
+          <img width="860" height="612" src="images/익산_글로벌교류센터.jpg" alt="익산 글로벌 교류센터">
         </div>
         <div class="hero-img hero-img-2">
-          <img src="images/원광대_60주년기념관.jpg" alt="원광대 60주년 기념관">
+          <img width="605" height="394" src="images/원광대_60주년기념관.jpg" alt="원광대 60주년 기념관">
         </div>
         <div class="hero-img hero-img-3">
-          <img src="images/내장산국립공원사무소.jpg" alt="내장산 국립공원 사무소">
+          <img width="1193" height="695" src="images/내장산국립공원사무소.jpg" alt="내장산 국립공원 사무소">
         </div>
       </div>
     </div>
@@ -580,7 +580,7 @@ section{padding:var(--section-pad) 0;position:relative}
     <div class="profile-grid">
       <div class="profile-img-wrap reveal">
         <div class="img-inner">
-          <img src="featured/profile.jpg" alt="김만민 건축사" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'profile-img-placeholder\'><strong style=\'font-size:1.15rem;letter-spacing:.3em;display:block;margin-bottom:10px;color:#8b6f3e;font-family:var(--font-display);\'>KIM MAN MIN</strong><span style=\'font-family:var(--font-latin);color:#8b6f3e;letter-spacing:.15em;\'>Architect · CVS · VMP</span></div>'">
+          <img loading="lazy" decoding="async" width="354" height="472" src="featured/profile.jpg" alt="김만민 건축사" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'profile-img-placeholder\'><strong style=\'font-size:1.15rem;letter-spacing:.3em;display:block;margin-bottom:10px;color:#8b6f3e;font-family:var(--font-display);\'>KIM MAN MIN</strong><span style=\'font-family:var(--font-latin);color:#8b6f3e;letter-spacing:.15em;\'>Architect · CVS · VMP</span></div>'">
         </div>
       </div>
       <div class="profile-content reveal">
@@ -795,7 +795,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- 교육연구 -->
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/원광대_60주년기념관.jpg" alt="원광대학교 60주년 기념관">
+        <img loading="lazy" decoding="async" width="605" height="394" src="images/원광대_60주년기념관.jpg" alt="원광대학교 60주년 기념관">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Memorial Hall</div>
           <div class="gallery-title">원광대학교 60주년 기념관</div>
@@ -804,7 +804,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/우석고등학교_본관.jpg" alt="우석고등학교 본관동">
+        <img loading="lazy" decoding="async" width="605" height="422" src="images/우석고등학교_본관.jpg" alt="우석고등학교 본관동">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · High School</div>
           <div class="gallery-title">우석고등학교 본관동 신축</div>
@@ -813,7 +813,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/익산_글로벌교류센터.jpg" alt="익산 글로벌 교류센터">
+        <img loading="lazy" decoding="async" width="860" height="612" src="images/익산_글로벌교류센터.jpg" alt="익산 글로벌 교류센터">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Global Center</div>
           <div class="gallery-title">익산 글로벌 교류센터 (조달청)</div>
@@ -822,7 +822,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/중화산도서관.jpg" alt="중화산 도서관">
+        <img loading="lazy" decoding="async" width="605" height="430" src="images/중화산도서관.jpg" alt="중화산 도서관">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · Library</div>
           <div class="gallery-title">중화산 도서관 (전주시)</div>
@@ -831,7 +831,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/원광보건대_행복기숙사.jpg" alt="원광보건대 행복기숙사">
+        <img loading="lazy" decoding="async" width="613" height="431" src="images/원광보건대_행복기숙사.jpg" alt="원광보건대 행복기숙사">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Dormitory</div>
           <div class="gallery-title">원광보건대학교 행복기숙사</div>
@@ -840,7 +840,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/훈산학원_체육관.jpg" alt="훈산학원 체육관">
+        <img loading="lazy" decoding="async" width="589" height="411" src="images/훈산학원_체육관.jpg" alt="훈산학원 체육관">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Gymnasium</div>
           <div class="gallery-title">훈산학원 (우석여고) 체육관</div>
@@ -849,7 +849,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/원광고등학교_특별교실.jpg" alt="원광고 특별교실">
+        <img loading="lazy" decoding="async" width="652" height="463" src="images/원광고등학교_특별교실.jpg" alt="원광고 특별교실">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Annex</div>
           <div class="gallery-title">원광고등학교 특별교실 증축</div>
@@ -858,7 +858,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/임실_봉황인재학당.jpg" alt="임실 봉황 인재학당">
+        <img loading="lazy" decoding="async" width="605" height="430" src="images/임실_봉황인재학당.jpg" alt="임실 봉황 인재학당">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Academy</div>
           <div class="gallery-title">임실 봉황 인재학당</div>
@@ -869,7 +869,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- 공공업무 -->
       <div class="gallery-item reveal" data-cat="public">
         <span class="gallery-label">설계</span>
-        <img src="images/내장산국립공원사무소.jpg" alt="내장산 국립공원 사무소">
+        <img loading="lazy" decoding="async" width="1193" height="695" src="images/내장산국립공원사무소.jpg" alt="내장산 국립공원 사무소">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · National Park</div>
           <div class="gallery-title">내장산 국립공원 사무소</div>
@@ -878,7 +878,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="public">
         <span class="gallery-label">설계</span>
-        <img src="images/한국전기안전공사_실증단지.jpg" alt="한국전기안전공사 실증단지">
+        <img loading="lazy" decoding="async" width="697" height="407" src="images/한국전기안전공사_실증단지.jpg" alt="한국전기안전공사 실증단지">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · Research</div>
           <div class="gallery-title">한국전기안전공사 연구원 실증단지</div>
@@ -887,7 +887,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="public">
         <span class="gallery-label">설계</span>
-        <img src="images/산림교육센터.jpg" alt="산림교육센터">
+        <img loading="lazy" decoding="async" width="637" height="454" src="images/산림교육센터.jpg" alt="산림교육센터">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · Forest Edu</div>
           <div class="gallery-title">산림 교육센터 (완주군)</div>
@@ -896,7 +896,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="public">
         <span class="gallery-label">설계</span>
-        <img src="images/익산_올폼사옥.jpg" alt="익산 올폼사옥">
+        <img loading="lazy" decoding="async" width="696" height="406" src="images/익산_올폼사옥.jpg" alt="익산 올폼사옥">
         <div class="gallery-overlay">
           <div class="gallery-category">Business · Corporate HQ</div>
           <div class="gallery-title">익산 ㈜올폼 사옥</div>
@@ -906,7 +906,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- 주거 -->
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/대전학하_오투그란데.jpg" alt="대전학하 오투그란데">
+        <img loading="lazy" decoding="async" width="695" height="408" src="images/대전학하_오투그란데.jpg" alt="대전학하 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">대전학하 A2·A3 오투그란데</div>
@@ -915,7 +915,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/군산_수송지구_오투그란데.jpg" alt="군산 수송지구 오투그란데">
+        <img loading="lazy" decoding="async" width="923" height="519" src="images/군산_수송지구_오투그란데.jpg" alt="군산 수송지구 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">군산 수송지구 오투그란데</div>
@@ -926,7 +926,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- 산업 -->
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계</span>
-        <img src="images/익산_하림증축.jpg" alt="익산 하림 증축">
+        <img loading="lazy" decoding="async" width="696" height="408" src="images/익산_하림증축.jpg" alt="익산 하림 증축">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Food Factory</div>
           <div class="gallery-title">익산 ㈜하림 공장 증축</div>
@@ -939,7 +939,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="edu">
         <span class="gallery-label">설계</span>
-        <img src="images/원광대_법학전문대학원.jpg" alt="원광대 법학전문대학원">
+        <img loading="lazy" decoding="async" width="605" height="419" src="images/원광대_법학전문대학원.jpg" alt="원광대 법학전문대학원">
         <div class="gallery-overlay">
           <div class="gallery-category">Education · Law School</div>
           <div class="gallery-title">원광대학교 법학전문대학원</div>
@@ -952,7 +952,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="competition">
         <span class="gallery-label">당선</span>
-        <img src="images/익산_유스호스텔_1.jpg" alt="익산 유스호스텔">
+        <img loading="lazy" decoding="async" width="700" height="433" src="images/익산_유스호스텔_1.jpg" alt="익산 유스호스텔">
         <div class="gallery-overlay">
           <div class="gallery-category">Competition · Youth Hostel</div>
           <div class="gallery-title">익산 유스호스텔 설계경기 (당선)</div>
@@ -961,7 +961,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="competition">
         <span class="gallery-label">실시설계</span>
-        <img src="images/익산_부송동도서관_실시.jpg" alt="익산 부송동 도서관 실시">
+        <img loading="lazy" decoding="async" width="796" height="550" src="images/익산_부송동도서관_실시.jpg" alt="익산 부송동 도서관 실시">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · Library (Final)</div>
           <div class="gallery-title">익산 부송동 도서관 건립공사</div>
@@ -970,7 +970,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="competition">
         <span class="gallery-label">BTL</span>
-        <img src="images/익산복합문화센터_BTL.jpg" alt="익산복합문화센터 BTL">
+        <img loading="lazy" decoding="async" width="796" height="565" src="images/익산복합문화센터_BTL.jpg" alt="익산복합문화센터 BTL">
         <div class="gallery-overlay">
           <div class="gallery-category">Competition · Cultural Center</div>
           <div class="gallery-title">익산 복합문화센터 BTL 현상설계</div>
@@ -982,7 +982,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/대전학하_A3.jpg" alt="대전학하 A3 오투그란데">
+        <img loading="lazy" decoding="async" width="591" height="371" src="images/대전학하_A3.jpg" alt="대전학하 A3 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">대전학하 A3블럭 오투그란데</div>
@@ -991,7 +991,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/전주하가_A2_오투그란데.jpg" alt="전주 하가지구 A2">
+        <img loading="lazy" decoding="async" width="697" height="407" src="images/전주하가_A2_오투그란데.jpg" alt="전주 하가지구 A2">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">전주 하가지구 A2 오투그란데</div>
@@ -1000,7 +1000,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/전주하가_A3_오투그란데.jpg" alt="전주 하가지구 A3">
+        <img loading="lazy" decoding="async" width="696" height="408" src="images/전주하가_A3_오투그란데.jpg" alt="전주 하가지구 A3">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">전주 하가지구 A3 오투그란데</div>
@@ -1009,7 +1009,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/전주송천_센트럴파크.jpg" alt="전주 송천동 센트럴파크">
+        <img loading="lazy" decoding="async" width="698" height="407" src="images/전주송천_센트럴파크.jpg" alt="전주 송천동 센트럴파크">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">전주 송천동 센트럴파크</div>
@@ -1018,7 +1018,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/대전교촌_제이파크.jpg" alt="대전 교촌 제이파크">
+        <img loading="lazy" decoding="async" width="566" height="432" src="images/대전교촌_제이파크.jpg" alt="대전 교촌 제이파크">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">대전 교촌지구 제이파크</div>
@@ -1027,7 +1027,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/군산소룡_제이파크.jpg" alt="군산 소룡동 제이파크">
+        <img loading="lazy" decoding="async" width="697" height="407" src="images/군산소룡_제이파크.jpg" alt="군산 소룡동 제이파크">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">군산 소룡동 제이파크</div>
@@ -1036,7 +1036,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/화성향남_오투그란데.jpg" alt="화성향남 오투그란데">
+        <img loading="lazy" decoding="async" width="697" height="407" src="images/화성향남_오투그란데.jpg" alt="화성향남 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">화성향남 오투그란데</div>
@@ -1045,7 +1045,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/익산배산_4블럭_오투그란데.jpg" alt="익산 배산지구 4블럭">
+        <img loading="lazy" decoding="async" width="765" height="574" src="images/익산배산_4블럭_오투그란데.jpg" alt="익산 배산지구 4블럭">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 배산지구 4블럭 오투그란데</div>
@@ -1054,7 +1054,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/한센인_간이양로_2014.jpg" alt="2014 한센인 간이양로시설">
+        <img loading="lazy" decoding="async" width="764" height="541" src="images/한센인_간이양로_2014.jpg" alt="2014 한센인 간이양로시설">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Welfare</div>
           <div class="gallery-title">2014 한센인 간이양로시설 연립주택</div>
@@ -1063,7 +1063,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/한센인_간이양로_2015.jpg" alt="2015 한센인 간이양로시설">
+        <img loading="lazy" decoding="async" width="764" height="541" src="images/한센인_간이양로_2015.jpg" alt="2015 한센인 간이양로시설">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Welfare</div>
           <div class="gallery-title">2015 한센인 간이양로시설 다세대주택</div>
@@ -1072,7 +1072,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/익산평화동_오투그란데.jpg" alt="익산 평화동 오투그란데">
+        <img loading="lazy" decoding="async" width="668" height="432" src="images/익산평화동_오투그란데.jpg" alt="익산 평화동 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 평화동 제일 오투그란데</div>
@@ -1081,7 +1081,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/김제신풍동_오투그란데.jpg" alt="김제 신풍동 오투그란데">
+        <img loading="lazy" decoding="async" width="1193" height="694" src="images/김제신풍동_오투그란데.jpg" alt="김제 신풍동 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">김제 신풍동 제일 오투그란데</div>
@@ -1090,7 +1090,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/익산어양동_3차_오투그란데.jpg" alt="익산 어양동 3차 오투그란데">
+        <img loading="lazy" decoding="async" width="697" height="408" src="images/익산어양동_3차_오투그란데.jpg" alt="익산 어양동 3차 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 어양동 3차 제일 오투그란데</div>
@@ -1099,7 +1099,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/모현_2차_오투그란데.jpg" alt="모현 2차 오투그란데">
+        <img loading="lazy" decoding="async" width="1194" height="695" src="images/모현_2차_오투그란데.jpg" alt="모현 2차 오투그란데">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">모현 제일 오투그란데 2차</div>
@@ -1108,7 +1108,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/익산마동_코아루.jpg" alt="익산 마동 코아루">
+        <img loading="lazy" decoding="async" width="1194" height="696" src="images/익산마동_코아루.jpg" alt="익산 마동 코아루">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 마동 코아루 아파트</div>
@@ -1117,7 +1117,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/익산마동_180-1.jpg" alt="익산 마동 180-1 아파트">
+        <img loading="lazy" decoding="async" width="1194" height="695" src="images/익산마동_180-1.jpg" alt="익산 마동 180-1 아파트">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 마동 180-1번지 아파트</div>
@@ -1126,7 +1126,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/배산_신일해피트리.jpg" alt="배산 신일 해피트리">
+        <img loading="lazy" decoding="async" width="1195" height="695" src="images/배산_신일해피트리.jpg" alt="배산 신일 해피트리">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">배산 신일 해피트리 아파트</div>
@@ -1135,7 +1135,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/남중동_아파트.jpg" alt="남중동 아파트">
+        <img loading="lazy" decoding="async" width="1196" height="699" src="images/남중동_아파트.jpg" alt="남중동 아파트">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 남중동 454-1번지 아파트</div>
@@ -1144,7 +1144,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="housing">
         <span class="gallery-label">설계</span>
-        <img src="images/익산팔봉동_아파트.jpg" alt="익산 팔봉동 아파트">
+        <img loading="lazy" decoding="async" width="1196" height="700" src="images/익산팔봉동_아파트.jpg" alt="익산 팔봉동 아파트">
         <div class="gallery-overlay">
           <div class="gallery-category">Residential · Apartment</div>
           <div class="gallery-title">익산 팔봉동 180번지 아파트</div>
@@ -1156,7 +1156,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/지에스이엠.jpg" alt="지에스이엠">
+        <img loading="lazy" decoding="async" width="984" height="696" src="images/지에스이엠.jpg" alt="지에스이엠">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Factory</div>
           <div class="gallery-title">지에스이엠㈜ 증축공사</div>
@@ -1165,7 +1165,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/사조_순창장류.jpg" alt="사조 순창장류 제조시설">
+        <img loading="lazy" decoding="async" width="985" height="696" src="images/사조_순창장류.jpg" alt="사조 순창장류 제조시설">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Food Factory</div>
           <div class="gallery-title">사조㈜ 순창장류 제조시설</div>
@@ -1174,7 +1174,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/전방_익산공장.jpg" alt="전방 익산공장">
+        <img loading="lazy" decoding="async" width="1108" height="698" src="images/전방_익산공장.jpg" alt="전방 익산공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Textile</div>
           <div class="gallery-title">전방㈜ 익산공장 신축</div>
@@ -1183,7 +1183,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/동양물산_왕궁.jpg" alt="동양물산 왕궁공장">
+        <img loading="lazy" decoding="async" width="623" height="434" src="images/동양물산_왕궁.jpg" alt="동양물산 왕궁공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Machinery</div>
           <div class="gallery-title">㈜동양물산 왕궁공장</div>
@@ -1192,7 +1192,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/제일사료_공주.jpg" alt="제일사료 공주공장">
+        <img loading="lazy" decoding="async" width="1059" height="681" src="images/제일사료_공주.jpg" alt="제일사료 공주공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Feed Factory</div>
           <div class="gallery-title">제일사료㈜ 공주공장</div>
@@ -1201,7 +1201,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/일진산업_삼기.jpg" alt="일진산업 익산삼기공장">
+        <img loading="lazy" decoding="async" width="836" height="473" src="images/일진산업_삼기.jpg" alt="일진산업 익산삼기공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Factory</div>
           <div class="gallery-title">일진산업㈜ 익산삼기공장</div>
@@ -1210,7 +1210,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/선진_군산사료.jpg" alt="선진 군산 사료공장">
+        <img loading="lazy" decoding="async" width="830" height="566" src="images/선진_군산사료.jpg" alt="선진 군산 사료공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Feed Factory</div>
           <div class="gallery-title">㈜선진 군산 사료공장</div>
@@ -1219,7 +1219,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/하림식품_1공장.jpg" alt="하림식품 1공장">
+        <img loading="lazy" decoding="async" width="1194" height="694" src="images/하림식품_1공장.jpg" alt="하림식품 1공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Food Factory</div>
           <div class="gallery-title">㈜하림식품 1공장 신축</div>
@@ -1228,7 +1228,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/소스산업화센터.jpg" alt="소스산업화센터">
+        <img loading="lazy" decoding="async" width="698" height="401" src="images/소스산업화센터.jpg" alt="소스산업화센터">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Food Cluster</div>
           <div class="gallery-title">국가식품클러스터 소스산업화센터</div>
@@ -1237,7 +1237,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/팜스코_동부.jpg" alt="팜스코 동부공장">
+        <img loading="lazy" decoding="async" width="892" height="502" src="images/팜스코_동부.jpg" alt="팜스코 동부공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Factory</div>
           <div class="gallery-title">㈜팜스코 동부공장 신축</div>
@@ -1246,7 +1246,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/지앤지_익산.jpg" alt="지앤지엔터프라이즈 공장">
+        <img loading="lazy" decoding="async" width="891" height="505" src="images/지앤지_익산.jpg" alt="지앤지엔터프라이즈 공장">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Factory</div>
           <div class="gallery-title">㈜지앤지엔터프라이즈 공장</div>
@@ -1255,7 +1255,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="industry">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/새만금_에디슨모터스.jpg" alt="새만금 에디슨모터스">
+        <img loading="lazy" decoding="async" width="1194" height="693" src="images/새만금_에디슨모터스.jpg" alt="새만금 에디슨모터스">
         <div class="gallery-overlay">
           <div class="gallery-category">Industrial · Auto Factory</div>
           <div class="gallery-title">군산 새만금 에디슨모터스 공장</div>
@@ -1268,7 +1268,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="culture">
         <span class="gallery-label">설계</span>
-        <img src="images/대전관저동_복합문화.jpg" alt="대전 관저동 복합문화시설">
+        <img loading="lazy" decoding="async" width="900" height="510" src="images/대전관저동_복합문화.jpg" alt="대전 관저동 복합문화시설">
         <div class="gallery-overlay">
           <div class="gallery-category">Culture · Cultural Complex</div>
           <div class="gallery-title">대전 서구 관저동 복합문화시설</div>
@@ -1281,7 +1281,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="medical">
         <span class="gallery-label">설계</span>
-        <img src="images/원광대병원_증축.jpg" alt="원광대 병원 증축">
+        <img loading="lazy" decoding="async" width="621" height="468" src="images/원광대병원_증축.jpg" alt="원광대 병원 증축">
         <div class="gallery-overlay">
           <div class="gallery-category">Medical · Hospital</div>
           <div class="gallery-title">원광대학교 병원 증축</div>
@@ -1290,7 +1290,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="medical">
         <span class="gallery-label">설계</span>
-        <img src="images/전북대_응급의료센터.jpg" alt="전북대 응급의료센터">
+        <img loading="lazy" decoding="async" width="900" height="510" src="images/전북대_응급의료센터.jpg" alt="전북대 응급의료센터">
         <div class="gallery-overlay">
           <div class="gallery-category">Medical · Emergency Center</div>
           <div class="gallery-title">전북대병원 권역응급의료센터·암센터</div>
@@ -1299,7 +1299,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="medical">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/모현동_송하빌딩.jpg" alt="모현동 송하빌딩">
+        <img loading="lazy" decoding="async" width="900" height="510" src="images/모현동_송하빌딩.jpg" alt="모현동 송하빌딩">
         <div class="gallery-overlay">
           <div class="gallery-category">Medical · Medical Building</div>
           <div class="gallery-title">모현동 1가 송하빌딩</div>
@@ -1308,7 +1308,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="medical">
         <span class="gallery-label">설계</span>
-        <img src="images/전북대병원_본관증축.jpg" alt="전북대병원 본관 증축">
+        <img loading="lazy" decoding="async" width="900" height="510" src="images/전북대병원_본관증축.jpg" alt="전북대병원 본관 증축">
         <div class="gallery-overlay">
           <div class="gallery-category">Medical · Hospital Expansion</div>
           <div class="gallery-title">전북대병원 본관 2·3층 증축</div>
@@ -1321,7 +1321,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="public">
         <span class="gallery-label">설계</span>
-        <img src="images/홍상광장_주차장.jpg" alt="홍상광장 및 주차장">
+        <img loading="lazy" decoding="async" width="741" height="524" src="images/홍상광장_주차장.jpg" alt="홍상광장 및 주차장">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · Plaza & Parking</div>
           <div class="gallery-title">홍상광장 및 주차장 조성</div>
@@ -1330,7 +1330,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="public">
         <span class="gallery-label">설계</span>
-        <img src="images/전주비보이광장.jpg" alt="전주 비보이광장">
+        <img loading="lazy" decoding="async" width="741" height="524" src="images/전주비보이광장.jpg" alt="전주 비보이광장">
         <div class="gallery-overlay">
           <div class="gallery-category">Public · Plaza & Parking</div>
           <div class="gallery-title">전주 비보이광장 및 주차장</div>
@@ -1343,7 +1343,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <!-- ============================================ -->
       <div class="gallery-item reveal" data-cat="religion">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/이리신광교회.jpg" alt="이리 신광교회">
+        <img loading="lazy" decoding="async" width="551" height="395" src="images/이리신광교회.jpg" alt="이리 신광교회">
         <div class="gallery-overlay">
           <div class="gallery-category">Religious · Church</div>
           <div class="gallery-title">이리 신광교회</div>
@@ -1352,7 +1352,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="religion">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/이리갈릴리교회.jpg" alt="이리 갈릴리교회">
+        <img loading="lazy" decoding="async" width="1194" height="696" src="images/이리갈릴리교회.jpg" alt="이리 갈릴리교회">
         <div class="gallery-overlay">
           <div class="gallery-category">Religious · Church</div>
           <div class="gallery-title">이리 갈릴리교회</div>
@@ -1361,7 +1361,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="religion">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/제일산정현교회.jpg" alt="제일 산정현교회">
+        <img loading="lazy" decoding="async" width="1195" height="697" src="images/제일산정현교회.jpg" alt="제일 산정현교회">
         <div class="gallery-overlay">
           <div class="gallery-category">Religious · Church</div>
           <div class="gallery-title">제일 산정현교회</div>
@@ -1370,7 +1370,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="religion">
         <span class="gallery-label">설계</span>
-        <img src="images/북일교회_교육관.jpg" alt="북일교회 교육관">
+        <img loading="lazy" decoding="async" width="1194" height="695" src="images/북일교회_교육관.jpg" alt="북일교회 교육관">
         <div class="gallery-overlay">
           <div class="gallery-category">Religious · Education Hall</div>
           <div class="gallery-title">북일교회 교육관</div>
@@ -1379,7 +1379,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="religion">
         <span class="gallery-label">설계·감리</span>
-        <img src="images/천광교회.jpg" alt="천광교회">
+        <img loading="lazy" decoding="async" width="1009" height="694" src="images/천광교회.jpg" alt="천광교회">
         <div class="gallery-overlay">
           <div class="gallery-category">Religious · Church</div>
           <div class="gallery-title">천광교회</div>
@@ -1388,7 +1388,7 @@ section{padding:var(--section-pad) 0;position:relative}
       </div>
       <div class="gallery-item reveal" data-cat="religion">
         <span class="gallery-label">설계</span>
-        <img src="images/동련교회.jpg" alt="동련교회">
+        <img loading="lazy" decoding="async" width="1009" height="694" src="images/동련교회.jpg" alt="동련교회">
         <div class="gallery-overlay">
           <div class="gallery-category">Religious · Church</div>
           <div class="gallery-title">동련교회</div>
@@ -1415,7 +1415,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 01</span>
           <span class="fp-role">CM · 진행중</span>
-          <img src="featured/featured-01.jpg" alt="Project 1" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#2b3e5c,#1f1e1a)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='전주 전시컨벤션센터<br>CM';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="1600" height="1131" src="featured/featured-01.jpg" alt="Project 1" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#2b3e5c,#1f1e1a)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='전주 전시컨벤션센터<br>CM';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">MICE · Construction Management</div>
@@ -1436,7 +1436,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 02</span>
           <span class="fp-role">CM · 진행중</span>
-          <img src="featured/featured-02.jpg" alt="Project 2" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#6b7a5a,#2b3e5c)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='군산남중·상일고<br>이전 CM';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="988" height="767" src="featured/featured-02.jpg" alt="Project 2" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#6b7a5a,#2b3e5c)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='군산남중·상일고<br>이전 CM';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">Education · Construction Management</div>
@@ -1457,7 +1457,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 03</span>
           <span class="fp-role">감리 · 완료</span>
-          <img src="featured/featured-03.jpg" alt="Project 3" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#a8613c,#5e4a26)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='익산 어양동<br>도시형생활주택';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="1600" height="1170" src="featured/featured-03.jpg" alt="Project 3" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#a8613c,#5e4a26)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='익산 어양동<br>도시형생활주택';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">Residential · Supervision</div>
@@ -1478,7 +1478,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 04</span>
           <span class="fp-role">상주감리</span>
-          <img src="featured/featured-04.jpg" alt="Project 4" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#8b6f3e,#a8613c)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='익산패션주얼리<br>R&D센터';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="1600" height="1130" src="featured/featured-04.jpg" alt="Project 4" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#8b6f3e,#a8613c)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='익산패션주얼리<br>R&D센터';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">R&amp;D · Resident Supervision</div>
@@ -1499,7 +1499,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 05</span>
           <span class="fp-role">설계</span>
-          <img src="images/내장산국립공원사무소.jpg" alt="내장산 국립공원 사무소">
+          <img loading="lazy" decoding="async" width="1193" height="695" src="images/내장산국립공원사무소.jpg" alt="내장산 국립공원 사무소">
         </div>
         <div class="fp-content">
           <div class="category">Public · National Park Office</div>
@@ -1520,7 +1520,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 06</span>
           <span class="fp-role">책임기술자</span>
-          <img src="featured/featured-06.jpg" alt="Project 6" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#2b3e5c,#8b6f3e)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='전북대<br>감염병대응센터';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="1194" height="697" src="featured/featured-06.jpg" alt="Project 6" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#2b3e5c,#8b6f3e)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='전북대<br>감염병대응센터';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">Medical · Infectious Disease Center</div>
@@ -1541,7 +1541,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 07</span>
           <span class="fp-role">설계</span>
-          <img src="featured/featured-07.jpg" alt="Project 7" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#6b7a5a,#a8613c)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='팔복예술공장';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="1024" height="725" src="featured/featured-07.jpg" alt="Project 7" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#6b7a5a,#a8613c)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='팔복예술공장';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">Urban Regeneration · Art Factory</div>
@@ -1562,7 +1562,7 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="fp-visual">
           <span class="fp-index">№ 08</span>
           <span class="fp-role">감리</span>
-          <img src="featured/featured-08.jpg" alt="Project 8" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#5e4a26,#1f1e1a)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='익산센트럴시티';this.parentElement.appendChild(d);">
+          <img loading="lazy" decoding="async" width="1600" height="1136" src="featured/featured-08.jpg" alt="Project 8" onerror="this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#5e4a26,#1f1e1a)';var d=document.createElement('div');d.style.cssText='position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-size:1.3rem;font-weight:400;text-align:center;padding:20px;letter-spacing:.05em;line-height:1.4;';d.innerHTML='익산센트럴시티';this.parentElement.appendChild(d);">
         </div>
         <div class="fp-content">
           <div class="category">Culture &amp; Assembly · Supervision</div>
@@ -1867,7 +1867,7 @@ section{padding:var(--section-pad) 0;position:relative}
     
     <div class="footer-bottom">
       <p>© 2026 KIM MAN MIN · ARCHITECT. All Projects &amp; Rights Reserved.</p>
-      <p style="font-family:var(--font-latin);letter-spacing:.15em;margin-top:8px">Portfolio Ver 1.1.4 · Updated 2026-11-12</p>
+      <p style="font-family:var(--font-latin);letter-spacing:.15em;margin-top:8px">Portfolio Ver 1.1.5 · Updated 2026-12-05</p>
     </div>
   </div>
 </footer>
@@ -1880,7 +1880,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <a href="https://manminkim-eng.github.io/26CM-VE-KIMMANMIN/">건설사업관리 · 가치공학</a>
       <a href="https://manminkim-eng.github.io/career/">경력 대시보드</a>
     </div>
-    <div class="mm-arc-ver">건축 포트폴리오 · Ver 1.1.4 · 2026-11-12</div>
+    <div class="mm-arc-ver">건축 포트폴리오 · Ver 1.1.5 · 2026-12-05</div>
   </div>
 </nav>
 
