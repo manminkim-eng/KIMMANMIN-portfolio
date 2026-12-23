@@ -675,8 +675,8 @@ section{padding:var(--section-pad) 0;position:relative}
           <li>학교시설 · 공공건축물 · 다중이용건축물</li>
         </ul>
         <div class="expertise-metrics">
-          <div class="metric"><div class="metric-num">780건</div><div class="metric-label">안전점검 누적</div></div>
-          <div class="metric"><div class="metric-num">30여건</div><div class="metric-label">내진성능평가</div></div>
+          <div class="metric"><div class="metric-num">890건+</div><div class="metric-label">안전점검 누적</div></div>
+          <div class="metric"><div class="metric-num">40여건</div><div class="metric-label">내진성능평가</div></div>
         </div>
       </div>
     </div>
@@ -1747,11 +1747,11 @@ section{padding:var(--section-pad) 0;position:relative}
     <div class="section-head reveal">
       <div class="eyebrow">Public Committee</div>
       <h2 class="section-title">공공 기술자문 <span class="it">위촉 활동</span></h2>
-      <p class="lede">익산시·전라북도·전북특별자치도 등 공공기관의 건축위원·기술자문단 위원으로 활동하며 지역 건축물의 안전성과 품질 향상에 기여하고 있습니다.</p>
+      <p class="lede">익산시·전라북도·전북특별자치도 등 공공기관의 건축위원·기술자문단 위원으로 활동하며 지역 건축물의 안전성과 품질 향상에 기여하고 있습니다. 2026년 12월에는 주거복지 업무 유공으로 전북특별자치도 도지사 표창을 받았습니다.</p>
     </div>
     <div class="committee-grid">
-      <div class="committee-card reveal" data-lb-img="assets/advisory/위촉장_익산시_2021_08.jpg" data-lb-title="익산시 건축위원회 위원" data-lb-sub="Iksan City · 2021.08 — 2027.07">
-        <div class="committee-period">2021.08 — 2027.07</div>
+      <div class="committee-card reveal" data-lb-img="assets/advisory/위촉장_익산시_2024_08.jpg" data-lb-title="익산시 건축위원회 위원 (재위촉)" data-lb-sub="Iksan City · 2024.08 — 2027.07">
+        <div class="committee-period">2021.08 — 2027.07 (2024.08 재위촉)</div>
         <div class="committee-title">익산시 건축위원회 위원</div>
         <div class="committee-org">위촉기관 : 익산시장<br>건축심의 · 허가 자문 · 도시경관 심사</div>
         <span class="committee-view-hint">위촉장 보기 <span>→</span></span>
@@ -1774,11 +1774,10 @@ section{padding:var(--section-pad) 0;position:relative}
         <div class="committee-org">위촉기관 : 익산시장<br>건축물 안전 자문</div>
         <span class="committee-view-hint">위촉장 보기 <span>→</span></span>
       </div>
-      <div class="committee-card reveal" data-lb-img="assets/advisory/위촉장_익산시_2024_08.jpg" data-lb-title="익산시 공공건축가" data-lb-sub="Iksan Public Architect · 2024.08 ~">
-        <div class="committee-period">2024.08 ~</div>
-        <div class="committee-title">익산시 공공건축가 위촉</div>
-        <div class="committee-org">위촉기관 : 익산시장<br>공공건축 품격 향상 자문</div>
-        <span class="committee-view-hint">위촉장 보기 <span>→</span></span>
+      <div class="committee-card reveal" style="cursor:default">
+        <div class="committee-period">2026.12.17</div>
+        <div class="committee-title">전북특별자치도 도지사 표창</div>
+        <div class="committee-org">수여기관 : 전북특별자치도<br>주거복지 업무 유공</div>
       </div>
     </div>
   </div>
@@ -1867,7 +1866,7 @@ section{padding:var(--section-pad) 0;position:relative}
     
     <div class="footer-bottom">
       <p>© 2026 KIM MAN MIN · ARCHITECT. All Projects &amp; Rights Reserved.</p>
-      <p style="font-family:var(--font-latin);letter-spacing:.15em;margin-top:8px">Portfolio Ver 1.1.7 · Updated 2026-12-05</p>
+      <p style="font-family:var(--font-latin);letter-spacing:.15em;margin-top:8px">Portfolio Ver 1.1.8 · Updated 2026-12-23</p>
     </div>
   </div>
 </footer>
@@ -1880,7 +1879,7 @@ section{padding:var(--section-pad) 0;position:relative}
       <a href="https://manminkim-eng.github.io/26CM-VE-KIMMANMIN/">건설사업관리 · 가치공학</a>
       <a href="https://manminkim-eng.github.io/career/">경력 대시보드</a>
     </div>
-    <div class="mm-arc-ver">건축 포트폴리오 · Ver 1.1.7 · 2026-12-05</div>
+    <div class="mm-arc-ver">건축 포트폴리오 · Ver 1.1.8 · 2026-12-23</div>
   </div>
 </nav>
 
@@ -2025,6 +2024,7 @@ document.querySelectorAll('.nav-links a[href^="#"], .btn-primary[href^="#"]').fo
     title: el.dataset.lbTitle,
     sub: el.dataset.lbSub
   }));
+  commGroup.push({ img:'assets/advisory/위촉장_익산시_2021_08.jpg', title:'익산시 건축위원회 위원 (최초 위촉)', sub:'Iksan City · 2021.08 — 2024.07' });
   commItems.forEach((el, i) => {
     el.addEventListener('click', (e) => {
       e.preventDefault();
