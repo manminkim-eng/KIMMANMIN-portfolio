@@ -29,7 +29,7 @@
 <link rel="icon" type="image/png" href="assets/profile/logo.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* 건축 포트폴리오 Ver 1.2.0 — 홈페이지(KIMMANMIN) · CM · VE 아카이브와 같은 색 · 글꼴 */
+/* 건축 포트폴리오 Ver 1.2.1 — 홈페이지(KIMMANMIN) · CM · VE 아카이브와 같은 색 · 글꼴 */
 :root{--y:#e89c07;--ink:#1b2750;--sub:#4b567c;--paper:#f3f5fa;--line:#cdd4e6;--link:#23408f;--g:clamp(18px,4vw,48px)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif;color:var(--ink);background:#fff;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -81,6 +81,12 @@ img{height:auto}[hidden]{display:none!important}figure a{display:block}.g a{over
 .end{background:none;color:var(--ink);border-top:3px solid var(--ink);margin-top:5mm;padding:2.5mm 0 0;break-inside:avoid}.end p,.end small{color:var(--sub);font-size:9pt}.end small{border:0;padding:0}.end .w{gap:1.5mm}.sp-pg .sp-f{break-before:page;padding-top:0;margin-top:0}
 .ce{break-inside:avoid}.sp-l .gg{grid-template-columns:repeat(8,1fr)}#featured,.sp-l #gallery,.sp-l #profile{break-before:page;padding-top:0}.sp-l .hero{grid-template-columns:.6fr 1.4fr}.sp-l #featured .l{display:none}.sp-l .fc img{aspect-ratio:2/1}.sp-l .fc p,.sp-l .fc .ro,.sp-l .fc dl div,.sp-l .fc dt{font-size:8pt}.sp-l .fc dl div{min-height:4.4mm}.sp-l .fc h3{font-size:10pt;margin-top:1.5mm}.sp-l .fg{grid-template-columns:repeat(5,1fr);gap:4mm}.sp-l .fc p:not(.ro){display:block}.v{padding:1mm 0}section.w{padding-top:6mm}.bl{padding:0}.sp-l .fc img{aspect-ratio:5/2}.sec>p.l{break-after:avoid}.sp-l .gg{grid-template-columns:repeat(9,1fr);gap:3mm 2.4mm}.sp-l #committee{break-before:page;padding-top:0}.li{break-before:avoid}.sp-l .wk{grid-template-columns:repeat(4,1fr)}.ad .v{grid-template-columns:30mm minmax(0,1fr)!important}.wk,.ces{gap:4mm 6mm;margin-top:3mm;break-inside:avoid}.wk>div,.ces>div{border-top-width:2px;padding-top:1.5mm}.wk h3,.ces h3{font-size:10.5pt}.wk p,.ces p,.wk dl div,.ces dl div,.wk dt,.ces dt,.big small{font-size:8.5pt;margin-top:0;line-height:1.4}.wk dl,.ces dl{padding-top:1.5mm}.wk dl div,.ces dl div{min-height:5.2mm;grid-template-columns:19mm 1fr}.ces .big{font-size:14pt}.sh{font-size:12pt;margin-top:5mm;break-after:avoid}.pb{font-size:8.5pt;margin-top:3mm}
 footer{background:none;color:var(--sub);margin-top:3mm;padding:0}.cp{border-color:var(--line);color:var(--sub);font-size:8.5pt;padding-top:2mm;flex-direction:row}.sp-x{display:none!important}.sp-pg .sp-f{break-before:page!important;padding-top:0!important}.sp-1{padding-top:0!important;break-before:auto!important}}
+/* Ver 1.2.1 — 분류 단추 같은 크기 · 크게 보기 그림 가운데 · 하단 카드 줄 없이 낮게 (화면만, 인쇄는 그대로) */
+@media screen{.ch{display:grid;grid-template-columns:repeat(9,1fr);gap:8px}.ch button{padding:0 4px;white-space:nowrap;letter-spacing:-.02em}
+#lb img{display:block}
+footer{padding:14px 0 12px}footer .w{gap:4px 40px}.bt>*{min-height:44px}.cp{border-top:0;padding-top:0}}
+@media screen and (max-width:1100px){.ch{grid-template-columns:repeat(5,1fr)}}
+@media screen and (max-width:760px){.ch{grid-template-columns:repeat(3,1fr);gap:6px}.ch button{font-size:14.5px}footer .w{gap:8px}footer .arc{border-top:0}.cp{gap:0}}
 </style>
 <style id="mm-page">@media print{@page{size:A4 portrait;margin:14mm 12mm 22mm 14mm}}</style>
 <script>
@@ -257,7 +263,7 @@ footer{background:none;color:var(--sub);margin-top:3mm;padding:0}.cp{border-colo
 </main>
 <footer><div class="w"><nav class="arc" aria-label="MANMIN 아카이브"><b aria-current="page">건축 포트폴리오</b><a href="https://manminkim-eng.github.io/26CM-VE-KIMMANMIN/">건설사업관리 · 가치공학</a><a href="https://manminkim-eng.github.io/career/">경력 대시보드</a></nav>
 <div class="bt"><a class="p" href="https://manminkim-eng.github.io/KIMMANMIN/#contact">문의하기</a><button type="button" id="pdf">PDF 출력</button></div>
-<p class="cp"><span>© 2026 KIM MANMIN · Architect. All rights reserved.</span><span>건축 포트폴리오 · Ver 1.2.0 · 2026-12-26</span></p></div></footer>
+<p class="cp"><span>© 2026 KIM MANMIN · Architect. All rights reserved.</span><span>건축 포트폴리오 · Ver 1.2.1 · 2026-12-26</span></p></div></footer>
 <dialog id="lb" aria-label="크게 보기"><img alt=""><p></p><div><button type="button" data-n="-1">이전</button><button type="button" data-c="1">닫기</button><button type="button" data-n="1">다음</button></div></dialog>
 <script>
 /* 작품 분류 · 나머지 보기 */
