@@ -84,6 +84,8 @@ footer{background:none;color:var(--sub);margin-top:3mm;padding:0}.cp{border-colo
 /* Ver 1.2.1 — 분류 단추 같은 크기 · 크게 보기 그림 가운데 · 하단 카드 줄 없이 낮게 (화면만, 인쇄는 그대로) */
 @media screen{.ch{display:grid;grid-template-columns:repeat(9,1fr);gap:8px}.ch button{padding:0 4px;white-space:nowrap;letter-spacing:-.02em}
 #lb img{display:block}
+/* 문서(자격증 · 위촉장 · 표창)는 종이 끝선이 보이게 회색 바탕 + 윤곽선. 작품 사진은 그대로 */
+#lb.doc{background:#cfd5e4}#lb.doc img{max-width:calc(100% - 28px);max-height:calc(94vh - 144px);margin:14px auto;box-sizing:border-box;border:1px solid #6b7596;background:#fff;box-shadow:0 2px 10px rgba(16,23,50,.28)}#lb.doc p,#lb.doc div{background:#fff}#lb.doc p{margin:0}
 footer{padding:14px 0 12px}footer .w{gap:4px 40px}.bt>*{min-height:44px}.cp{border-top:0;padding-top:0}}
 @media screen and (max-width:1100px){.ch{grid-template-columns:repeat(5,1fr)}}
 @media screen and (max-width:760px){.ch{grid-template-columns:repeat(3,1fr);gap:6px}.ch button{font-size:14.5px}footer .w{gap:8px}footer .arc{border-top:0}.cp{gap:0}header nav{gap:6px}header nav a{white-space:nowrap}}
@@ -311,7 +313,7 @@ footer{padding:14px 0 12px}footer .w{gap:4px 40px}.bt>*{min-height:44px}.cp{bord
 </main>
 <footer><div class="w"><nav class="arc" aria-label="MANMIN 아카이브"><b aria-current="page">건축 포트폴리오</b><a href="https://manminkim-eng.github.io/26CM-VE-KIMMANMIN/">건설사업관리 · 가치공학</a><a href="https://manminkim-eng.github.io/career/">경력 대시보드</a></nav>
 <div class="bt"><a class="p" href="https://manminkim-eng.github.io/KIMMANMIN/#contact">문의하기</a><button type="button" id="pdf">PDF 출력</button></div>
-<p class="cp"><span>© 2026 KIM MANMIN · Architect. All rights reserved.</span><span>건축 포트폴리오 · Ver 1.3.1 · 2026-12-30</span></p></div></footer>
+<p class="cp"><span>© 2026 KIM MANMIN · Architect. All rights reserved.</span><span>건축 포트폴리오 · Ver 1.3.2 · 2026-12-30</span></p></div></footer>
 <dialog id="lb" aria-label="크게 보기"><img alt=""><p></p><div><button type="button" data-n="-1">이전</button><button type="button" data-c="1">닫기</button><button type="button" data-n="1">다음</button></div></dialog>
 <script>
 /* 작품 분류 · 나머지 보기 */
@@ -320,7 +322,7 @@ B.forEach(function(b){b.onclick=function(){var f=b.dataset.f;B.forEach(function(
 m.onclick=function(){var x=g.querySelector('.m a');open=true;g.classList.add('all');m.hidden=true;x.focus({preventScroll:true})}})();
 /* 사진 · 자격증 · 위촉장 크게 보기 — 같은 묶음 안에서 앞뒤로 넘김 */
 (function(){var D=document,l=D.getElementById('lb'),im=l.querySelector('img'),p=l.querySelector('p'),S=[],i=0;if(!l.showModal)return;
-function show(){var a=S[i];im.src=a.getAttribute('href');im.alt=a.dataset.t;p.textContent=a.dataset.t;var s=D.createElement('small');s.textContent=a.dataset.s+' · '+(i+1)+' / '+S.length;p.appendChild(s)}
+function show(){var a=S[i];l.className=a.dataset.g==='gal'?'':'doc';im.src=a.getAttribute('href');im.alt=a.dataset.t;p.textContent=a.dataset.t;var s=D.createElement('small');s.textContent=a.dataset.s+' · '+(i+1)+' / '+S.length;p.appendChild(s)}
 function mv(n){i=(i+n+S.length)%S.length;show()}
 D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-g]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();S=[].slice.call(D.querySelectorAll('a[data-g="'+a.dataset.g+'"]')).filter(function(x){return x.hasAttribute('data-x')||x.getClientRects().length});i=S.indexOf(a);show();l.showModal()});
 l.addEventListener('click',function(e){var n=e.target.dataset.n;if(n)mv(+n);else if(e.target===l||e.target.dataset.c)l.close()});
